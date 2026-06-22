@@ -1,0 +1,17 @@
+RELATÓRIO DE OPERAÇÃO MLOps
+==================================
+duracao_segundos: 83
+dificuldade: facil
+modo: SOLO
+cenario: operacao_completa
+precisao: 10.152284263959391
+contencao: 86.95652173913044
+destruidos: 40
+escaparam: 2
+colisoes: 4
+danos: 5
+combo_maximo: 12
+tempo_medio_resposta: 2.3604166666666666
+destruidos_por_tipo: {'data_drift': 14, 'outlier_batch': 8, 'schema_break': 14, 'latency_spike': 4}
+bonus_coletados: {'tiro_triplo': 1, 'auto_scaling': 3}
+recomendacao: Precisão baixa: use os guias de mira e espere o alvo entrar na faixa.

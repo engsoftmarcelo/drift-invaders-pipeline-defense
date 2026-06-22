@@ -1,0 +1,8 @@
+nivel_volume=1
+efeitos_reduzidos=False
+derrotas_consecutivas=2
+assistencia=False
+alto_contraste=False
+iniciais=JOG
+dificuldade=facil
+cenario=operacao_completa

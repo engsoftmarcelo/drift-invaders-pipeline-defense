@@ -1,0 +1,2 @@
+JOG;1095;facil;solo;operacao_completa;nao
+JOG;855;facil;solo;operacao_completa;nao
